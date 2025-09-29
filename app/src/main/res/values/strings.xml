@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Kinde Android App</string>
+    <string name="login_button">Login with Kinde</string>
+    <string name="get_entitlements_button">Get Entitlements</string>
+    <string name="logout_button">Logout</string>
+    <string name="welcome_message">Welcome to Kinde Android App!</string>
+    <string name="authenticated_message">You are successfully authenticated!</string>
+    <string name="loading">Loading...</string>
+    <string name="error_occurred">An error occurred: %1$s</string>
+    <string name="no_entitlements">No entitlements found</string>
+    <string name="entitlements_title">Your Entitlements:</string>
+    <string name="entitlement_key_hint">Enter entitlement key</string>
+    <string name="get_entitlement_by_key_button">Get Entitlement by Key</string>
+</resources>

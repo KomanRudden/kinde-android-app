@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="error_red">#EF4444</color>
+    <color name="gray">#9CA3AF</color>
+    <color name="kinde_purple">#6D28D9</color>
+    <color name="kinde_purple_dark">#5B21B6</color>
+    <color name="light_gray">#F5F5F5</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">Kinde Android App</string>
+    <string name="authenticated_message">You are successfully authenticated!</string>
+    <string name="entitlement_key_hint">Enter entitlement key</string>
+    <string name="entitlements_title">Your Entitlements:</string>
+    <string name="error_occurred">An error occurred: %1$s</string>
+    <string name="get_entitlement_by_key_button">Get Entitlement by Key</string>
+    <string name="get_entitlements_button">Get Entitlements</string>
+    <string name="loading">Loading...</string>
+    <string name="login_button">Login with Kinde</string>
+    <string name="logout_button">Logout</string>
+    <string name="no_entitlements">No entitlements found</string>
+    <string name="welcome_message">Welcome to Kinde Android App!</string>
+    <style name="Theme.KindeAndroidApp" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        
+        <item name="colorPrimary">@color/kinde_purple</item>
+        <item name="colorPrimaryVariant">@color/kinde_purple_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        
+        <item name="colorSecondary">@color/kinde_purple</item>
+        <item name="colorSecondaryVariant">@color/kinde_purple_dark</item>
+        <item name="colorOnSecondary">@color/black</item>
+        
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        
+    </style>
+</resources>

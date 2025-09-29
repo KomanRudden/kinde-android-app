@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.2.2" type="partial_results">
+    <map id="UnsafeIntentLaunch">
+            <map id="unprotected">
+                <entry
+                    name="net.openid.appauth.RedirectUriReceiverActivity"
+                    boolean="true"/>
+                <entry
+                    name="com.kinde.androidapp.MainActivity"
+                    boolean="true"/>
+            </map>
+    </map>
+    <map id="UnusedResources">
+        <location id="R.string.no_entitlements"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="10"
+            column="13"
+            startOffset="529"
+            endLine="10"
+            endColumn="35"
+            endOffset="551"/>
+        <location id="R.string.error_occurred"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="9"
+            column="13"
+            startOffset="462"
+            endLine="9"
+            endColumn="34"
+            endOffset="483"/>
+        <location id="R.string.loading"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="8"
+            column="13"
+            startOffset="415"
+            endLine="8"
+            endColumn="27"
+            endOffset="429"/>
+        <entry
+            name="model"
+            string="attr[colorPrimaryVariant(R)],color[light_gray(U),black(U),kinde_purple(U),gray(U),error_red(U),white(U),kinde_purple_dark(U)],drawable[ic_launcher_foreground(U)],id[entitlementsContentTextView(U),welcomeTextView(U),errorTextView(U),entitlementsScrollView(U),entitlementKeyInput(U),logoutButton(U),entitlementKeyEditText(U),getEntitlementByKeyButton(U),authenticatedTextView(U),getEntitlementsButton(U),progressBar(U),loginButton(U),entitlementsTitleTextView(D)],layout[activity_main(U),activity_landing(U)],mipmap[ic_launcher_round(U),ic_launcher(U)],string[get_entitlements_button(U),login_button(U),error_occurred(D),welcome_message(U),loading(D),get_entitlement_by_key_button(U),logout_button(U),app_name(U),authenticated_message(U),entitlement_key_hint(U),no_entitlements(D),entitlements_title(U)],style[Theme_KindeAndroidApp(U),Theme_MaterialComponents_DayNight_DarkActionBar(R)],xml[data_extraction_rules(U),backup_rules(U)];16^1d^3^14^1b^6^a^5,17^22^3^12^1a^6^d^11^23^10^1f^c^e^25^1^2^4^20^5,18^3^8,19^3^8,26^27^3^7^6^2^0;;;"/>
+    </map>
+
+</incidents>

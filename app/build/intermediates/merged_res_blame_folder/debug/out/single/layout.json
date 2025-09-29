@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.kinde.androidapp-mergeDebugResources-35:/layout/activity_landing.xml",
+        "source": "com.kinde.androidapp-main-38:/layout/activity_landing.xml"
+    },
+    {
+        "merged": "com.kinde.androidapp-mergeDebugResources-35:/layout/activity_main.xml",
+        "source": "com.kinde.androidapp-main-38:/layout/activity_main.xml"
+    }
+]

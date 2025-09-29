@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "com.kinde.androidapp-merged_res-36:/xml_backup_rules.xml.flat",
+        "source": "com.kinde.androidapp-main-38:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.kinde.androidapp-merged_res-36:/xml_data_extraction_rules.xml.flat",
+        "source": "com.kinde.androidapp-main-38:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.kinde.androidapp-merged_res-36:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.kinde.androidapp-main-38:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.kinde.androidapp-merged_res-36:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.kinde.androidapp-main-38:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.kinde.androidapp-merged_res-36:/layout_activity_landing.xml.flat",
+        "source": "com.kinde.androidapp-main-38:/layout/activity_landing.xml"
+    },
+    {
+        "merged": "com.kinde.androidapp-merged_res-36:/layout_activity_main.xml.flat",
+        "source": "com.kinde.androidapp-main-38:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.kinde.androidapp-merged_res-36:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.kinde.androidapp-main-38:/drawable/ic_launcher_foreground.xml"
+    }
+]
